@@ -8,9 +8,9 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.release>24</maven.compiler.release>
+        <maven.compiler.release>21</maven.compiler.release>
         <exec.mainClass>com.mycompany.eyod_proyecto.EyOD_Proyecto</exec.mainClass>
-        <javafx.version>26.0.2</javafx.version>
+        <javafx.version>21.0.2</javafx.version>
     </properties>
 
     <dependencies>
@@ -24,6 +24,20 @@
             <artifactId>javafx-fxml</artifactId>
             <version>${javafx.version}</version>
         </dependency>
+        <dependency>
+<groupId>org.sellcom</groupId>
+    <artifactId>sellcom-javafx</artifactId>
+    <version>1.0.1</version>
+    <type>jar</type>
+    <exclusions>
+        <exclusion>
+            <groupId>org.jfxcore</groupId>
+            <artifactId>javafx-graphics</artifactId>
+        </exclusion>
+    </exclusions>
+
+        </dependency>
+       
     </dependencies>
 
     <build>
